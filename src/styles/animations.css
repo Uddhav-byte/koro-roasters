@@ -1,0 +1,96 @@
+@keyframes koro-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes koro-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes koro-drawer-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes koro-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes koro-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes koro-pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.animate-fade-in {
+  animation: koro-fade-in 320ms var(--ease-editorial) both;
+}
+
+.animate-fade-up {
+  animation: koro-fade-up 520ms var(--ease-editorial) both;
+}
+
+.animate-drawer-in {
+  animation: koro-drawer-in 360ms var(--ease-editorial) both;
+}
+
+.animate-modal-in {
+  animation: koro-modal-in 280ms var(--ease-editorial) both;
+}
+
+.animate-toast-in {
+  animation: koro-toast-in 260ms var(--ease-editorial) both;
+}
+
+.animate-pulse-dot {
+  animation: koro-pulse-dot 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
